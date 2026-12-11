@@ -297,7 +297,7 @@ Publish the website in the given URL.
 </body>
 </html>
 ```
-#ADMINISTRATION
+# ADMINISTRATION
 ```
 <!DOCTYPE html>
 <html>
